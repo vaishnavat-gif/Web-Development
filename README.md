@@ -225,8 +225,10 @@ To reset to seed data, open your browser's DevTools → Application → Local St
 
 ## 🙌 Acknowledgements
 
+Course - Web Development
 Ms. R Ponmalar
 
 ---
 
-*Made with ❤️ and React*
+## Live Now
+
