@@ -10,11 +10,8 @@ A clean, responsive **daily habit tracking** Single Page Application built with 
 ## 📸 Screenshots
 
 ```
-Screenshots/
-├── Screenshot (61).png   — Main dashboard view
-└── Screenshot (62).png   — Filtered habits view
-```
-
+<img width="1920" height="1080" alt="Screenshot (61)" src="https://github.com/user-attachments/assets/87f3cb2a-1016-4283-a004-acf2b96f9610" />
+<img width="1920" height="1080" alt="Screenshot (62)" src="https://github.com/user-attachments/assets/ea31ecd7-3a4b-41a8-984d-9c7c363430dd" />
 ---
 
 ## ✨ Features
